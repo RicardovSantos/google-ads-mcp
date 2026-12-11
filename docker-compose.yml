@@ -1,0 +1,11 @@
+services:
+  google-ads-mcp:
+    build: .
+    env_file: .env          # copie .env.example para .env e preencha
+    ports:
+      - "127.0.0.1:8000:8000"   # só local; para expor, use proxy reverso com HTTPS
+    volumes:
+      - dados:/data         # guarda a autorização do Google e a auditoria
+    restart: unless-stopped
+volumes:
+  dados:

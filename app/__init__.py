@@ -1,0 +1,1 @@
+"""MCP do Google Ads."""

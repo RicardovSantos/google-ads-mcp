@@ -17,6 +17,12 @@ Claude --(MCP)--> google-ads-mcp --(OAuth da sua conta Google)--> Google Ads API
 
 > **Atenção:** campanhas gastam dinheiro. Leia o [SECURITY.md](SECURITY.md) antes de usar com contas reais.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Gerir as contas de clientes numa conta administradora (MCC) e entender índice de qualidade e termos de pesquisa no painel tomava tempo. | 46 ferramentas, com cada mudança validada no próprio Google antes da prévia, teto de orçamento e de CPC, e tudo nascendo pausado. |
+
 ## Ferramentas (46)
 
 | Área | Ferramentas |
